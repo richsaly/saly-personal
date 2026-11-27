@@ -1,0 +1,144 @@
+
+.about-page {
+  min-height: 100vh;
+  padding: 70px 6% 40px;
+  background: #f7f9fc;
+  color: #172033;
+}
+
+.about-hero {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-eyebrow {
+  color: #2563eb;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.about-hero h1 {
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin-bottom: 24px;
+}
+
+.about-hero h1 span {
+  color: #2563eb;
+}
+
+.about-intro {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #5b6475;
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.about-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(23, 32, 51, 0.04);
+}
+
+.about-card h2 {
+  font-size: 1.35rem;
+  margin: 0 0 16px;
+}
+
+.about-card p,
+.about-card li {
+  color: #5b6475;
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
+.about-card p + p {
+  margin-top: 14px;
+}
+
+.about-card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.about-card li + li {
+  margin-top: 10px;
+}
+
+.about-quote {
+  background: #172033;
+  color: #ffffff;
+}
+
+.about-quote h2 {
+  color: #ffffff;
+}
+
+.about-quote p {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.about-quote span {
+  display: block;
+  color: #cbd5e1;
+  line-height: 1.8;
+}
+
+.about-back {
+  max-width: 1100px;
+  margin: 35px auto 0;
+}
+
+.about-back a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.about-back a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .about-page {
+    padding: 45px 5% 30px;
+  }
+
+  .about-hero {
+    margin-bottom: 35px;
+  }
+
+  .about-hero h1 {
+    letter-spacing: -0.8px;
+  }
+
+  .about-intro {
+    font-size: 1rem;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-card {
+    padding: 23px;
+  }
+}
